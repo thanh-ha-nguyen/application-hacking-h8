@@ -11,3 +11,5 @@
 ### h7
 - e) Optional, recommended: 5. Implement repeating-key XOR.
 - g) Optional: 6. Break repeating-key XOR.
+- h) Optional: 7. AES in ECB mode.
+- i) Optional: 8. Detect AES in ECB mode.
